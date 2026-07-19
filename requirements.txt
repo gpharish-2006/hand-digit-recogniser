@@ -1,0 +1,10 @@
+ipykernel
+numpy
+matplotlib
+pillow
+fastapi
+torchvision
+torch
+uvicorn
+pydantic
+python-multipart

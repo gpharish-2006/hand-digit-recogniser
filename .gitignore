@@ -1,0 +1,5 @@
+__pycache__/
+data/
+uploads/
+hand_digit_cnn.pth
+dataset/
